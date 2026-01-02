@@ -1,0 +1,57 @@
+# ============================================
+# Kaggle Dogs vs Cats PyTorch Project
+# Requirements file generated based on current conda base environment
+# Python version: 3.12 (recommended)
+# Generated from: Anaconda base environment
+# ============================================
+
+# ========== Core PyTorch packages ==========
+torch==2.9.1
+torchvision==0.24.1
+
+# ========== Data processing and numerical computing ==========
+numpy==1.26.4
+
+# ========== Image processing ==========
+Pillow==12.0.0
+
+# ========== Visualization ==========
+matplotlib==3.8.4
+
+# ========== Machine learning metrics and utilities ==========
+scikit-learn==1.4.2
+
+# ========== TensorBoard for training visualization ==========
+tensorboard==2.19.0
+
+# ========== Notes ==========
+# The following are standard library modules (no installation needed):
+# - os
+# - argparse
+# - random
+# - csv
+# - math
+# - sys
+
+# TensorBoard dependencies (usually installed automatically):
+# - absl-py
+# - grpcio
+# - markdown
+# - packaging
+# - protobuf
+# - setuptools
+# - six
+# - tensorboard-data-server
+# - werkzeug
+
+# Installation instructions:
+# 1. For CPU version:
+#    pip install -r requirements.txt
+#
+# 2. For GPU version (CUDA), install PyTorch separately first:
+#    Visit https://pytorch.org/ to get the correct command for your CUDA version
+#    Then: pip install -r requirements.txt
+#
+# 3. Using conda (recommended):
+#    conda install pytorch torchvision -c pytorch
+#    pip install -r requirements.txt
